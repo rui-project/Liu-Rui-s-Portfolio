@@ -123,6 +123,19 @@
 	// Background.
 		$wrapper._parallax(0.925);
 
+	// Back to top.
+		var language = (document.documentElement.lang || 'en').toLowerCase(),
+			backToTopLabel = language.indexOf('de') === 0 ? 'Zurück nach oben' : 'Back to top',
+			$backToTop = $('<a href="#wrapper" class="back-to-top icon solid fa-arrow-up" aria-label="' + backToTopLabel + '"></a>')
+				.appendTo($body),
+			toggleBackToTop = function() {
+				$backToTop.toggleClass('is-visible', $window.scrollTop() > 480);
+			};
+
+		$window
+			.on('scroll.back-to-top resize.back-to-top', toggleBackToTop)
+			.trigger('scroll.back-to-top');
+
 	// Nav Panel.
 
 		// Toggle.

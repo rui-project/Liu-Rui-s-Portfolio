@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Liu Rui portfolio mark</title>
+  <rect width="64" height="64" rx="13" fill="#14213d"/>
+  <path d="M13 13h7v31h17v7H13z" fill="#ffffff"/>
+  <path d="M31 13h12c9 0 14 5 14 12 0 5-3 9-8 11l10 15h-9L41 38h-3v13h-7zm7 7v11h5c4 0 7-2 7-6 0-3-2-5-7-5z" fill="#ffffff"/>
+  <rect x="13" y="51" width="46" height="4" rx="2" fill="#e76f51"/>
+</svg>

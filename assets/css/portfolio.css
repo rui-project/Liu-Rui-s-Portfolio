@@ -1021,3 +1021,12 @@ a:focus-visible, button:focus-visible {
 		transition-duration: 0.01ms !important;
 	}
 }
+
+/* Allow long German page headings to wrap without changing typography. */
+html[lang="de"] .experience-page #main > .post header.major > h1,
+html[lang="de"] .experience-page #main > .post > h2,
+html[lang="de"] .publications-page #main > .post header.major > h1 {
+	white-space: normal;
+	hyphens: auto;
+	overflow-wrap: anywhere;
+}

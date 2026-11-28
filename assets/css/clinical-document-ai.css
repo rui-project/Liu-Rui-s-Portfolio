@@ -1,0 +1,25 @@
+
+.clinical-case {font-size: max(1rem, 16px); line-height:1.8;}
+.clinical-case header.major h1 {font-size:clamp(2rem,5vw,3.7rem);letter-spacing:.03em;}
+.clinical-case header.major p {font-style:normal;}
+.clinical-case section {padding-top:2rem;margin-top:2rem;border-top:1px solid #d9dfe5;scroll-margin-top:2rem;}
+.clinical-case h2 {font-size:clamp(1.4rem,3vw,2rem);letter-spacing:.04em;}
+.clinical-case h3 {font-size:1.05rem;letter-spacing:.06em;margin-top:2rem;}
+.clinical-case p,.clinical-case td {text-align:left;}
+.clinical-case .tags {justify-content:center;}
+.clinical-case .scope-note {padding:1.2rem 1.4rem;background:#f4f6f8;border-left:4px solid #14213d;}
+.case-nav {display:flex;flex-wrap:wrap;gap:1rem 2rem;font-family:Arial,sans-serif;}
+.clinical-case blockquote {font-style:normal;background:#f4f6f8;padding:1.3rem 1.5rem;margin:1rem 0 1.5rem;}
+.clinical-case .draft-quote {border-color:#a94f27;}
+.clinical-case .reviewed-quote {border-color:#26705b;}
+.clinical-case .case-caption {font: max(.9rem,14px)/1.7 Arial,sans-serif;color:#5d6978;}
+.clinical-case pre {white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.75;font-size:max(.9rem,14px);}
+.clinical-case pre code {white-space:pre-wrap;}
+.clinical-case summary {cursor:pointer;font-family:Arial,sans-serif;font-weight:bold;padding:1rem 0;}
+.clinical-case video {display:block;width:100%;height:auto;background:#122a24;margin:1.5rem 0;}
+.clinical-case .actions {flex-wrap:wrap;}
+.case-metrics {display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin:1.5rem 0;}
+.case-metrics div {background:#f4f6f8;padding:1.4rem;}
+.case-metrics dt {font:700 1.9rem Arial,sans-serif;color:#14213d;}
+.case-metrics dd {margin:.6rem 0 0;}
+@media(max-width:600px){.case-metrics{grid-template-columns:1fr;}.clinical-case blockquote{padding:1rem;}.clinical-case .button{font-size:.75rem;}.clinical-case th,.clinical-case td{min-width:10rem;}}

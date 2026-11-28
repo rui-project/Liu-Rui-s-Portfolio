@@ -1,0 +1,21 @@
+WEBVTT
+
+00:00.000 --> 00:15.000
+Reconstructed walkthrough based on the verified SYN-06 run.
+Synthetic German first-session notes; no real patient contact.
+
+00:15.000 --> 00:35.000
+The draft changes what “rarely” describes.
+An exact source quote alone does not establish semantic fidelity.
+
+00:35.000 --> 00:50.000
+Human review restores the meaning: the behavior rarely occurs
+when Person F arranges something with one person.
+
+00:50.000 --> 01:10.000
+Markdown retains open questions and before-and-after revisions.
+Missing date and conflicting onset estimates remain unresolved.
+
+01:10.000 --> 01:21.000
+87.4 seconds: generation and parsing. 382.8 seconds: full assisted run.
+Time savings require a matched comparison.
